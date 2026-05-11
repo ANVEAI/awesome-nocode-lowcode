@@ -51,6 +51,8 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Learning](#learning)
 - [Blog Posts](#blog-posts)
 
+- [VoiceForms](https://voiceforms.anvevoice.app) - No-code voice form builder. One-line embed. AI-powered responses.
+
 ## Agentic Apps
 - [Manifest](https://www.manifest.build/) - Build governed agentic apps with an AI powered workflow builder.
 
